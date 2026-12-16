@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Meesam Raza: Data Scientist, ML Engineer, GenAI and Agentic AI Developer, based in Khairpur, Pakistan" />
+<img src="./banner.svg" width="100%" alt="Meesam Raza: Data Scientist, ML Engineer, GenAI and Agentic AI Developer" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=800&height=50&lines=Data+Scientist+%7C+ML+Engineer;Fine-tuning+LLMs+with+PEFT+%26+LoRA;Building+RAG-powered+conversational+agents;Designing+agentic+AI+workflows" alt="Typing animation: Data Scientist, ML Engineer, fine-tuning LLMs, RAG agents, agentic AI workflows" />
 
 <br/>
 
@@ -10,32 +14,33 @@
 <a href="https://portfolio-website-delta-amber-62.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio website" /></a>&nbsp;
 <a href="mailto:meesamraza331@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email Meesam Raza" /></a>
 
+<br/><br/>
+
+<img src="https://img.shields.io/badge/OPEN_TO_WORK-AI%2FML_Engineer-00D4FF?style=for-the-badge&labelColor=0D1117" alt="Open to work as an AI/ML Engineer" />
+
 </div>
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## 01 · About
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="middle">
 
 I'm a **Data Scientist and LLM Application Developer** building production-ready generative and agentic AI systems. My work sits where machine learning, NLP and software engineering meet: pipelines that are accurate, scalable, maintainable, and genuinely useful to the people who rely on them.
 
 I care most about the gap between a working demo and a system people can trust, so I spend as much time on evaluation, data quality and deployment as on the models themselves.
 
+**Based in:** Khairpur, Sindh, Pakistan 🇵🇰
+**Open to:** AI / ML Engineer roles
+
 </td>
-<td width="42%" valign="top">
+<td width="40%" align="center" valign="middle">
 
-**Currently**
-
-- Building RAG-powered conversational agents
-- Building AI-driven resume analyzers
-- Building agentic workflows with tool use
-- Learning LangChain LCEL and multi-agent orchestration
-- Fine-tuning domain LLMs with PEFT and LoRA
+<img src="./neural-net.svg" width="100%" alt="Animated neural network illustration" />
 
 </td>
 </tr>
@@ -46,14 +51,20 @@ I care most about the gap between a working demo and a system people can trust, 
 ## 02 · Impact
 
 <div align="center">
-<img src="./assets/metrics.svg" width="100%" alt="Impact in numbers: 10,000 plus records cleaned, 20 percent less missing data, 3 times faster reporting, 88 percent model accuracy" />
+<img src="./impact.svg" width="100%" alt="Impact in numbers: 10,000 plus records cleaned, 20 percent less missing data, 3 times faster reporting, 88 percent model accuracy" />
 </div>
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## 03 · Tech Stack
+
+<div align="center">
+<img src="./skills-marquee.svg" width="100%" alt="Scrolling skills: Python, SQL, scikit-learn, LangChain, RAG, LoRA, Docker, AWS and more" />
+</div>
+
+<br/>
 
 **Languages & Databases**
 
@@ -76,14 +87,26 @@ I care most about the gap between a working demo and a system people can trust, 
 ### How I build AI systems
 
 <div align="center">
-<img src="./assets/pipeline.svg" width="100%" alt="Six stage pipeline: Data, Embed, Retrieve, Fine-tune, Agents, Deploy" />
+<img src="./pipeline.svg" width="100%" alt="Six stage pipeline: Data, Embed, Retrieve, Fine-tune, Agents, Deploy" />
 </div>
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
-## 04 · Featured Projects
+## 04 · What I Build
+
+| Area | What I'm building |
+|:---|:---|
+| 🤖 **RAG Chatbots** | Conversational agents grounded in your own documents using Retrieval-Augmented Generation |
+| 🕸️ **Agentic AI** | LLM agents that plan, call tools and orchestrate multi-step workflows |
+| 📄 **Resume Analyzers** | NLP and LLM screening tools that match talent with opportunity |
+| 🎛️ **LLM Fine-tuning** | Domain-specific models using PEFT and LoRA |
+| 📊 **Data Science Pipelines** | End-to-end analysis, feature engineering and ML modeling workflows |
+
+<br/>
+
+## 05 · Featured Projects
 
 <table>
 <tr>
@@ -157,9 +180,9 @@ Text classification project that separates spam from legitimate email.
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
-## 05 · GitHub Analytics
+## 06 · GitHub Analytics
 
 <div align="center">
 
@@ -170,13 +193,20 @@ Text classification project that separates spam from legitimate email.
 
 <img src="https://streak-stats.demolab.com?user=meesam331&theme=dark&hide_border=true&background=0D1117&ring=6C63FF&fire=00D4FF&currStreakLabel=A78BFA&sideLabels=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border_radius=12" alt="GitHub contribution streak for meesam331" />
 
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meesam331/meesam331/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/meesam331/meesam331/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
 </div>
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
-## 06 · Certifications & Learning
+## 07 · Certifications & Learning
 
 <table>
 <tr>
@@ -213,9 +243,9 @@ Text classification project that separates spam from legitimate email.
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
-## 07 · Let's Connect
+## 08 · Let's Connect
 
 I'm actively seeking **AI / ML Engineer** opportunities and always happy to talk about AI research, RAG and agentic systems, or open-source collaboration.
 
@@ -226,6 +256,6 @@ I'm actively seeking **AI / ML Engineer** opportunities and always happy to talk
 
 <br/><br/>
 
-<sub>Thanks for visiting. Let's build something useful.</sub>
+<img src="./footer.svg" width="100%" alt="Thanks for visiting" />
 
 </div>
